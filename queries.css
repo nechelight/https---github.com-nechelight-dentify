@@ -1,0 +1,124 @@
+@media (max-width: 980px) {
+  .hero-layout,
+  .hero-media-grid,
+  .page-split,
+  .feature-layout,
+  .editorial-grid,
+  .quote-layout,
+  .contact-composition,
+  .asymmetric-grid,
+  .cta-ribbon,
+  .footer-inner,
+  .stats-grid,
+  .service-mosaic.wide-mosaic {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-topbar {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-tags {
+    justify-content: flex-start;
+  }
+
+  .hero-note-card {
+    max-width: none;
+  }
+
+  .appointment-card {
+    position: relative;
+    width: 100%;
+    margin: 1rem 0 0;
+  }
+
+  .large-copy-card {
+    grid-column: span 1;
+  }
+
+  .service-mosaic {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .header-inner {
+    grid-template-columns: auto auto;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+    justify-self: end;
+  }
+
+  .primary-nav {
+    position: absolute;
+    top: calc(100% + 0.75rem);
+    right: 1rem;
+    left: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 1rem;
+    border: 1px solid rgba(31, 49, 45, 0.08);
+    border-radius: 24px;
+    background: rgba(248, 251, 247, 0.97);
+    box-shadow: 0 18px 44px rgba(21, 36, 42, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-0.75rem) scale(0.98);
+    transform-origin: top center;
+    transition: opacity var(--transition), transform var(--transition), visibility 0s linear var(--transition);
+  }
+
+  .primary-nav.is-open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+    transition: opacity var(--transition), transform var(--transition), visibility 0s linear 0s;
+  }
+
+  .cta-actions {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 680px) {
+  .hero-shell,
+  .page-shell {
+    padding-top: 1rem;
+  }
+
+  .hero-frame,
+  .page-frame {
+    padding: 1rem;
+  }
+
+  .service-mosaic {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-image-stage,
+  .page-visual-card,
+  .editorial-image {
+    min-height: 20rem;
+  }
+
+  .button,
+  .button-ghost,
+  .button-sm {
+    width: 100%;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+  }
+
+  .container {
+    width: min(calc(100% - 1.1rem), 100%);
+  }
+}

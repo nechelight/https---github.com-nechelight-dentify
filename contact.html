@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Dentify to book a dental appointment, ask about treatment options, or reach out for urgent dental support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="queries.css">
+  <title>Contact Dentify | Book Your Dental Appointment</title>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Dentify</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+        <span class="nav-toggle-bars" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+        <img class="nav-toggle-close" src="images/Close-icon.webp" alt="" aria-hidden="true">
+      </button>
+      <nav class="primary-nav" id="primary-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a class="button button-sm" href="#contact-form">Book Appointment</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-shell">
+      <div class="container page-frame reveal">
+        <div class="page-kicker">
+          <span class="mini-brand">Get in touch</span>
+        </div>
+        <div class="page-split">
+          <div class="page-copy">
+            <p class="eyebrow">Book a visit with confidence</p>
+            <h1>Ask a question, request an appointment, or reach out when you need dental care fast.</h1>
+            <p>
+              Whether you are due for a routine visit, thinking about cosmetic treatment, or dealing with discomfort, our team is here to help you take the next step clearly and calmly.
+            </p>
+          </div>
+          <div class="page-visual-card contact-visual-card">
+            <img class="section-image" src="images/dental smile.avif" alt="Smiling dental patient">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-composition">
+        <div class="contact-notes reveal">
+          <div class="mosaic-card">
+            <h3>Book your next checkup</h3>
+            <p>Stay on top of your oral health with routine visits that help prevent small issues from becoming bigger ones.</p>
+          </div>
+          <div class="mosaic-card">
+            <h3>Ask about cosmetic treatment</h3>
+            <p>If you want to improve your smile, we can guide you through the options that best match your goals.</p>
+          </div>
+          <div class="mosaic-card">
+            <h3>Get help fast for dental pain</h3>
+            <p>If something feels urgent, reach out as soon as possible so we can help guide you toward the right care.</p>
+          </div>
+        </div>
+
+        <form class="contact-form contact-form-premium reveal reveal-delay" id="contact-form" action="https://formspree.io/f/mojppyov" method="POST">
+          <p class="eyebrow">Request an appointment</p>
+          <h2>Tell us what you need, and we will help you take it from there.</h2>
+          <input type="hidden" name="form_name" value="Contact Appointment Form">
+          <input id="full-name" name="full_name" type="text" placeholder="Full Name" required>
+          <input id="email" name="email" type="email" placeholder="Email Address" required>
+          <input id="phone" name="phone" type="tel" placeholder="Phone Number" required>
+          <select id="service" name="service">
+            <option value="">What do you need help with?</option>
+            <option>Routine checkup and cleaning</option>
+            <option>Cosmetic dentistry</option>
+            <option>Restorative treatment</option>
+            <option>Emergency dental care</option>
+          </select>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us a little about what you need." required></textarea>
+          <button class="button" type="submit">Send Appointment Request</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-note">Once submitted, our team will review your request and get back to you as soon as possible.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-block">
+        <a class="brand brand-footer" href="index.html">Dentify</a>
+        <p class="footer-summary">Calm, modern dental care for routine visits, cosmetic treatment, and urgent dental concerns.</p>
+        <a class="footer-link-cta" href="contact.html">Book Appointment</a>
+      </div>
+      <div class="footer-column">
+        <p class="footer-heading">Quick Links</p>
+        <div class="footer-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="services.html">Services</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div class="footer-column">
+        <p class="footer-heading">Contact</p>
+        <div class="footer-links footer-links-stack">
+          <a href="tel:+2348118359438">+234 811 835 9438</a>
+          <a href="mailto:dentify@gmail.com">dentify@gmail.com</a>
+          <span>Lakowe Lakes, Lagos, Nigeria</span>
+          <span>Open daily: 9:00 AM to 5:00 PM</span>
+        </div>
+      </div>
+      <div class="footer-meta-row">
+        <p class="footer-meta">&copy; 2026 Dentify. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
